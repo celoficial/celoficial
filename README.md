@@ -1,32 +1,24 @@
+<img src="assets/hero.svg" width="100%" alt="MR UNDER. Software architecture and engineering." />
+
 ## Hey! 💻🎮
 
-<div>
-  <a href="https://github.com/celoficial">
-    <img align="center" src="https://komarev.com/ghpvc/?username=celoficial&color=green" alt="celoficial" />
-  </a>
-</div>
+I've been building software for 20 years. These days I design cloud systems for teams around the world and put GenAI to work inside real products.
 
-<br>
+> I fix race conditions for a living and still lose at Mario Kart.
 
-> deploys to prod · loses in ranked
+## Snake
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/celoficial/celoficial/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/celoficial/celoficial/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>
 
-<div>
-  <img height="180em" width="50%" src="https://github-readme-stats.vercel.app/api?username=celoficial&show_icons=true&theme=dracula"/>
-  <img height="180em" width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=celoficial&layout=compact&langs_count=16&theme=dracula" />
-</div>
+## Get in touch
 
-<br>
+X is where I post shorter stuff: architecture opinions, whatever's on my mind and the occasional rant.
 
-<div>
-  <img src="https://skillicons.dev/icons?i=dotnet,rust,py,nodejs,angular,react,nextjs,aws,docker,kubernetes,terraform" />
-</div>
+<p>
+  <a href="https://x.com/mrunder_oficial"><img src="assets/btn-x.svg" height="44" alt="X" /></a>
+</p>
 
-<br>
-
-![Snake animation](https://github.com/celoficial/celoficial/blob/output/github-snake-dark.svg)
-
-<!--
-**celoficial/celoficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+<img src="https://komarev.com/ghpvc/?username=celoficial&color=f119ed&style=flat-square&label=profile+views" alt="Profile views" />

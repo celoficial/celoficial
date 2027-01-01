@@ -18,6 +18,15 @@ jobs:
       # Checks repo under $GITHUB_WORKSHOP, so your job can access it
       - uses: actions/checkout@v4
 
+      # Painel de estatisticas (scripts/stats.mjs).
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix scripts && node scripts/stats.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+
       # Repositorio que será utilizado para gerar os arquivos.
       - uses: Platane/snk@v3
         id: snake-gif
